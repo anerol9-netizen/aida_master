@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аида — Brow & Lash Master | Ламинирование ресниц и брови в Ростове-на-Дону</title>
+    <meta name="description" content="Мастер по ламинированию ресниц и оформлению бровей Аида в Ростове-на-Дону (ЗЖМ, ул. 339-й Стрелковой Дивизии, 10А/18). Рейтинг 5.0 (60 отзывов). Онлайн-запись.">
+    
+    <!-- Google Fonts: Playfair Display & Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF7F2',
+                        creamDark: '#F2ECE3',
+                        espresso: '#1F1B18',
+                        espressoMuted: '#5C534D',
+                        terracotta: '#B68468',
+                        terracottaHover: '#9E6E53',
+                        terracottaLight: '#F4EAE3',
+                        sandBorder: '#EAE2D8',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Manrope"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(31, 27, 24, 0.06)',
+                        'card': '0 4px 20px -2px rgba(31, 27, 24, 0.04)',
+                        'modal': '0 25px 50px -12px rgba(31, 27, 24, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Кастомные скроллбары и плавные переходы */
+        body {
+            background-color: #FAF7F2;
+            color: #1F1B18;
+            font-family: 'Manrope', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .font-serif-display {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Скрытие скроллбара для горизонтального скролла фильтров и дат */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Анимация модального окна */
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(16px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .animate-modal {
+            animation: modalFadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Декоративная арка */
+        .arch-frame {
+            border-radius: 9999px 9999px 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-cream text-espresso selection:bg-terracotta selection:text-white pb-20 md:pb-0">
+
+    <!-- ================= ШАПКА (HEADER) ================= -->
+    <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-sandBorder transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Логотип -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-terracottaLight border border-terracotta/30 flex items-center justify-center text-terracotta font-serif text-xl font-semibold group-hover:bg-terracotta group-hover:text-white transition-colors">
+                    А
+                </div>
+                <div>
+                    <span class="font-serif text-xl font-semibold tracking-tight block leading-none">Аида</span>
+                    <span class="text-[11px] uppercase tracking-[0.18em] text-espressoMuted block mt-1">Brow &amp; Lash Master</span>
+                </div>
+            </a>
+
+            <!-- Навигация (Десктоп) -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-espressoMuted">
+                <a href="#services" class="hover:text-terracotta transition-colors">Услуги и прайс</a>
+                <a href="#approach" class="hover:text-terracotta transition-colors">Подход и составы</a>
+                <a href="#reviews" class="hover:text-terracotta transition-colors">Отзывы <span class="text-xs text-terracotta font-semibold ml-0.5">5.0</span></a>
+                <a href="#contacts" class="hover:text-terracotta transition-colors">Контакты</a>
+            </nav>
+
+            <!-- Действия в шапке -->
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/79000000000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%B8%D0%B4%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%83." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   aria-label="Написать в WhatsApp"
+                   class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full border border-sandBorder bg-white text-espresso hover:border-terracotta hover:text-terracotta transition-colors">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                </a>
+                <button onclick="openBookingModal()" 
+                        class="px-5 py-2.5 rounded-full bg-espresso text-cream text-sm font-medium hover:bg-terracotta transition-all shadow-sm active:scale-[0.98]">
+                    Записаться онлайн
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ПЕРВЫЙ ЭКРАН (HERO) ================= -->
+    <section class="relative overflow-hidden pt-8 pb-16 sm:pt-14 sm:pb-24 lg:pt-20 lg:pb-28">
+        <!-- Мягкий фоновый градиент -->
+        <div class="absolute top-0 right-0 -z-10 w-[520px] h-[520px] bg-terracotta/10 rounded-full blur-3xl translate-x-1/3 -translate-y-1/4 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -z-10 w-[400px] h-[400px] bg-creamDark rounded-full blur-3xl -translate-x-1/3 translate-y-1/4 pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Левая текстовая колонка -->
+                <div class="lg:col-span-7 space-y-6 sm:space-y-8">
+                    <!-- Бейдж репутации и локации -->
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-sandBorder shadow-card text-xs sm:text-sm font-medium">
+                            <span class="text-amber-500 text-base leading-none">★</span>
+                            <span class="font-bold text-espresso">5.0</span>
+                            <span class="text-espressoMuted">(60 отзывов клиентов)</span>
+                        </div>
+                        <a href="#contacts" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-terracottaLight/70 border border-terracotta/20 text-xs sm:text-sm text-espresso hover:bg-terracottaLight transition-colors">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-terracotta shrink-0"></i>
+                            <span>Ростов-на-Дону, ЗЖМ</span>
+                        </a>
+                    </div>
+
+                    <!-- Главный заголовок -->
+                    <div class="space-y-4">
+                        <p class="text-xs sm:text-sm uppercase tracking-[0.22em] text-terracotta font-semibold">
+                            Эстетика естественного взгляда
+                        </p>
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[54px] font-medium text-espresso leading-[1.12] tracking-tight">
+                            Аида — мастер по ламинированию ресниц и оформлению бровей
+                        </h1>
+                        <p class="text-base sm:text-lg text-espressoMuted max-w-xl leading-relaxed font-normal">
+                            Создаю выразительный завиток ресниц и гармоничную архитектуру бровей без эффекта перегруженности. Бережные составы премиум-класса, 100% стерильность и результат, который радует до 8 недель.
+                        </p>
+                    </div>
+
+                    <!-- Адресная плашка -->
+                    <div class="flex items-start sm:items-center gap-3 p-3.5 rounded-2xl bg-white/80 border border-sandBorder max-w-xl">
+                        <div class="w-9 h-9 rounded-xl bg-terracottaLight flex items-center justify-center text-terracotta shrink-0">
+                            <i data-lucide="navigation" class="w-4 h-4"></i>
+                        </div>
+                        <div class="text-xs sm:text-sm">
+                            <p class="font-semibold text-espresso">ул. 339-й Стрелковой Дивизии, 10А/18</p>
+                            <p class="text-espressoMuted">Советский район (ЗЖМ), Ростов-на-Дону • Ежедневно 10:00 – 20:00</p>
+                        </div>
+                    </div>
+
+                    <!-- Две главные кнопки действия -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+                        <button onclick="openBookingModal()" 
+                                class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-terracotta text-white font-medium text-base hover:bg-terracottaHover transition-all shadow-soft active:scale-[0.98]">
+                            <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                            <span>Записаться онлайн</span>
+                        </button>
+                        <a href="https://wa.me/79000000000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%B8%D0%B4%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%83." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-white border border-sandBorder text-espresso font-medium text-base hover:border-terracotta hover:text-terracotta transition-all shadow-card active:scale-[0.98]">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-emerald-600"></i>
+                            <span>Написать в WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Правая эстетичная композиция -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Декоративная рамка-арка -->
+                        <div class="arch-frame bg-gradient-to-b from-terracottaLight via-white to-creamDark p-3 sm:p-4 border border-sandBorder shadow-soft">
+                            <div class="arch-frame overflow-hidden relative aspect-[4/5] bg-[#E8DFD5]">
+                                <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=900&q=85" 
+                                     onerror="this.onerror=null;this.src='https://placehold.co/800x1000/EAE2D8/1F1B18?text=Aida+Brow+%26+Lash';"
+                                     alt="Эстетика естественного взгляда — ламинирование ресниц и брови" 
+                                     class="w-full h-full object-cover object-center">
+                                
+                                <!-- Мягкое затемнение снизу для читаемости подписи -->
+                                <div class="absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-transparent"></div>
+                                
+                                <div class="absolute bottom-5 left-5 right-5 text-white">
+                                    <p class="font-serif italic text-lg sm:text-xl leading-snug">
+                                        «Подчеркнуть природную красоту, сохранив мягкость и здоровье каждого волоска»
+                                    </p>
+                                    <p class="text-xs uppercase tracking-widest text-white/80 mt-2">— Аида</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Плавающая карточка 1: Стерильность и уход -->
+                        <div class="hidden sm:flex items-center gap-3 bg-white/95 backdrop-blur-md border border-sandBorder rounded-2xl p-3.5 shadow-soft absolute -left-8 top-12 max-w-[235px]">
+                            <div class="w-10 h-10 rounded-full bg-terracottaLight flex items-center justify-center text-terracotta shrink-0">
+                                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-espresso">Индивидуальный подбор</p>
+                                <p class="text-[11px] text-espressoMuted leading-tight mt-0.5">Изгиб валика и оттенок строго под ваш цветотип</p>
+                            </div>
+                        </div>
+
+                        <!-- Плавающая карточка 2: Стерильность -->
+                        <div class="flex items-center gap-3 bg-white/95 backdrop-blur-md border border-sandBorder rounded-2xl p-3.5 shadow-soft absolute -bottom-5 right-3 sm:-right-4 max-w-[240px]">
+                            <div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-700 shrink-0">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-espresso">100% стерильность</p>
+                                <p class="text-[11px] text-espressoMuted leading-tight mt-0.5">Крафт-пакеты вскрываются при вас, одноразовые расходники</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= УСЛУГИ И ПРАЙС ================= -->
+    <section id="services" class="py-16 sm:py-24 bg-white border-y border-sandBorder">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Заголовок секции и фильтры -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Прайс-лист</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-medium text-espresso mt-2">Услуги и стоимость</h2>
+                    <p class="text-sm sm:text-base text-espressoMuted mt-2 max-w-xl">
+                        Прозрачные цены без скрытых доплат. В каждую процедуру уже включена консультация, подбор формы и финальный уход.
+                    </p>
+                </div>
+
+                <!-- Кнопки фильтрации -->
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="category-filters">
+                    <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-medium transition-all whitespace-nowrap bg-espresso text-cream">
+                        Все услуги
+                    </button>
+                    <button data-filter="lashes" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all whitespace-nowrap bg-cream text-espressoMuted hover:text-espresso border border-sandBorder">
+                        Ресницы
+                    </button>
+                    <button data-filter="brows" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all whitespace-nowrap bg-cream text-espressoMuted hover:text-espresso border border-sandBorder">
+                        Брови
+                    </button>
+                    <button data-filter="combo" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all whitespace-nowrap bg-cream text-espressoMuted hover:text-espresso border border-sandBorder">
+                        Комплексы
+                    </button>
+                </div>
+            </div>
+
+            <!-- Сетка услуг (рендерится через JS для синхронизации с модалкой записи) -->
+            <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Карточки вставляются скриптом -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= ПРЕИМУЩЕСТВА И ПОДХОД ================= -->
+    <section id="approach" class="py-16 sm:py-24 bg-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+                <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Философия работы</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-medium text-espresso mt-2">Почему клиенты выбирают Аиду</h2>
+                <p class="text-sm sm:text-base text-espressoMuted mt-3">
+                    Внимание к деталям, бережная работа с натуральными волосками и атмосфера, в которой можно по-настоящему отдохнуть.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Преимущество 1 -->
+                <div class="bg-white rounded-3xl p-7 border border-sandBorder shadow-card hover:shadow-soft transition-shadow">
+                    <div class="w-12 h-12 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center mb-5">
+                        <i data-lucide="eye" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-medium text-espresso mb-2.5">Индивидуальный подбор</h3>
+                    <p class="text-sm text-espressoMuted leading-relaxed">
+                        Подбираю валики, изгиб и микс красителей строго под анатомию ваших глаз, направление роста ресниц и природный цветотип.
+                    </p>
+                </div>
+
+                <!-- Преимущество 2 -->
+                <div class="bg-white rounded-3xl p-7 border border-sandBorder shadow-card hover:shadow-soft transition-shadow">
+                    <div class="w-12 h-12 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center mb-5">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-medium text-espresso mb-2.5">Премиальные составы</h3>
+                    <p class="text-sm text-espressoMuted leading-relaxed">
+                        Работаю на сертифицированных составах <strong>InLei, Lash Botox, Bronsun и Shik</strong> — они питают структуру и не пересушивают волоски.
+                    </p>
+                </div>
+
+                <!-- Преимущество 3 -->
+                <div class="bg-white rounded-3xl p-7 border border-sandBorder shadow-card hover:shadow-soft transition-shadow">
+                    <div class="w-12 h-12 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center mb-5">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-medium text-espresso mb-2.5">Стерильность по СанПиН</h3>
+                    <p class="text-sm text-espressoMuted leading-relaxed">
+                        Полный цикл дезинфекции и ПСО инструментов, сухожар с индикаторами и одноразовые расходные материалы в уютной студии на ЗЖМ.
+                    </p>
+                </div>
+
+                <!-- Преимущество 4 -->
+                <div class="bg-white rounded-3xl p-7 border border-sandBorder shadow-card hover:shadow-soft transition-shadow">
+                    <div class="w-12 h-12 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center mb-5">
+                        <i data-lucide="clock" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-medium text-espresso mb-2.5">Стойкость 6–8 недель</h3>
+                    <p class="text-sm text-espressoMuted leading-relaxed">
+                        Плавное и красивое отрастание без заломов и «перекрученных» кончиков. Вы экономите до 20 минут на утреннем макияже каждый день.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ОТЗЫВЫ КЛИЕНТОВ ================= -->
+    <section id="reviews" class="py-16 sm:py-24 bg-white border-y border-sandBorder">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Сводный блок рейтинга -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 pb-12 border-b border-sandBorder">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Репутация</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-medium text-espresso mt-2">Отзывы моих клиентов</h2>
+                    <p class="text-sm sm:text-base text-espressoMuted mt-2 max-w-xl">
+                        Более 85% девушек возвращаются на повторные процедуры и рекомендуют студию подругам.
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-5 bg-cream rounded-3xl px-6 py-5 border border-sandBorder self-start lg:self-auto">
+                    <div class="text-center">
+                        <div class="font-serif text-4xl sm:text-5xl font-semibold text-espresso leading-none">5.0</div>
+                        <div class="text-xs text-espressoMuted mt-1">из 5.0</div>
+                    </div>
+                    <div class="h-12 w-px bg-sandBorder"></div>
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-500 text-lg">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="text-sm font-semibold text-espresso mt-1">На основе 60 отзывов</p>
+                        <p class="text-xs text-espressoMuted">Подтверждённые визиты</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточки отзывов -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+                <!-- Отзыв 1 -->
+                <article class="bg-cream/60 rounded-3xl p-7 border border-sandBorder flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-500 text-sm">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <span class="text-xs text-espressoMuted">Комбо «Идеальный взгляд»</span>
+                        </div>
+                        <p class="text-sm text-espresso leading-relaxed">
+                            «Делала у Аиды ламинирование ресниц и оформление бровей впервые — я в полном восторге! Завиток получился невероятно естественным, ресницы распахнулись, при этом никакого дискомфорта во время процедуры. Очень уютный кабинет на 339-й Стрелковой Дивизии, чуть не уснула на кушетке.»
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-sandBorder/80">
+                        <div class="w-9 h-9 rounded-full bg-terracottaLight text-terracotta font-semibold text-sm flex items-center justify-center">
+                            ЕК
+                        </div>
+                        <div>
+                            <p class="text-sm font-semibold text-espresso">Екатерина К.</p>
+                            <p class="text-xs text-espressoMuted">Постоянный клиент</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Отзыв 2 -->
+                <article class="bg-cream/60 rounded-3xl p-7 border border-sandBorder flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-500 text-sm">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <span class="text-xs text-espressoMuted">Архитектура бровей</span>
+                        </div>
+                        <p class="text-sm text-espresso leading-relaxed">
+                            «Долго искала на Западном мастера, который не делает чёрные графичные брови, а работает деликатно. Аида идеально попала в мой русый оттенок! Форма симметричная, ухоженная, краска держалась на коже и волосках очень достойно. Теперь только сюда.»
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-sandBorder/80">
+                        <div class="w-9 h-9 rounded-full bg-terracottaLight text-terracotta font-semibold text-sm flex items-center justify-center">
+                            АМ
+                        </div>
+                        <div>
+                            <p class="text-sm font-semibold text-espresso">Алина М.</p>
+                            <p class="text-xs text-espressoMuted">Ростов-на-Дону</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Отзыв 3 -->
+                <article class="bg-cream/60 rounded-3xl p-7 border border-sandBorder flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-500 text-sm">
+                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            </div>
+                            <span class="text-xs text-espressoMuted">Ламинирование + ботокс</span>
+                        </div>
+                        <p class="text-sm text-espresso leading-relaxed">
+                            «Прошло уже 6 недель после ламинирования с ботоксом, а ресницы до сих пор красиво лежат и выглядят плотными! Очень нравится стерильность — всё открывается при тебе, мастер подробно рассказывает про уход. Спасибо за золотые руки и приятное общение!»
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-sandBorder/80">
+                        <div class="w-9 h-9 rounded-full bg-terracottaLight text-terracotta font-semibold text-sm flex items-center justify-center">
+                            ДС
+                        </div>
+                        <div>
+                            <p class="text-sm font-semibold text-espresso">Дарья С.</p>
+                            <p class="text-xs text-espressoMuted">Постоянный клиент</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= КОНТАКТЫ И КАК ДОБРАТЬСЯ ================= -->
+    <section id="contacts" class="py-16 sm:py-24 bg-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-[32px] border border-sandBorder shadow-soft overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- Информация о студии -->
+                    <div class="lg:col-span-6 p-8 sm:p-12 flex flex-col justify-between space-y-8">
+                        <div>
+                            <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Локация</span>
+                            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-espresso mt-2">Жду вас в студии</h2>
+                            <p class="text-sm sm:text-base text-espressoMuted mt-3">
+                                Удобное расположение в Советском районе (ЗЖМ). Приём ведётся строго по предварительной записи, чтобы всё время было посвящено только вам.
+                            </p>
+
+                            <div class="space-y-5 mt-8">
+                                <!-- Адрес -->
+                                <div class="flex items-start gap-4">
+                                    <div class="w-11 h-11 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center shrink-0">
+                                        <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs uppercase tracking-wider text-espressoMuted font-semibold">Адрес</p>
+                                        <p class="text-base font-semibold text-espresso mt-0.5">г. Ростов-на-Дону, ул. 339-й Стрелковой Дивизии, 10А/18</p>
+                                        <p class="text-xs text-espressoMuted mt-0.5">Советский район (ЗЖМ)</p>
+                                    </div>
+                                </div>
+
+                                <!-- График работы -->
+                                <div class="flex items-start gap-4">
+                                    <div class="w-11 h-11 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center shrink-0">
+                                        <i data-lucide="clock" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs uppercase tracking-wider text-espressoMuted font-semibold">График работы</p>
+                                        <p class="text-base font-semibold text-espresso mt-0.5">Ежедневно с 10:00 до 20:00</p>
+                                        <p class="text-xs text-espressoMuted mt-0.5">По предварительной онлайн-записи</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Кнопки действий -->
+                        <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-2">
+                            <button onclick="openBookingModal()" 
+                                    class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-terracotta text-white text-sm font-medium hover:bg-terracottaHover transition-all shadow-sm">
+                                <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                                <span>Записаться онлайн</span>
+                            </button>
+                            <a href="https://wa.me/79000000000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%B8%D0%B4%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%83." 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-cream border border-sandBorder text-espresso text-sm font-medium hover:border-terracotta transition-all">
+                                <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
+                                <span>Написать в WhatsApp</span>
+                            </a>
+                            <a href="https://yandex.ru/maps/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D1%83%D0%BB.%20339-%D0%B9%20%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%94%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D0%B8%2C%2010%D0%90%2F18" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-cream border border-sandBorder text-espresso text-sm font-medium hover:border-terracotta transition-all">
+                                <i data-lucide="map" class="w-4 h-4 text-terracotta"></i>
+                                <span>Открыть в Яндекс Картах</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Интерактивная карта / Визуальная схема локации -->
+                    <div class="lg:col-span-6 relative min-h-[340px] lg:min-h-full bg-creamDark border-t lg:border-t-0 lg:border-l border-sandBorder">
+                        <iframe 
+                            title="Карта проезда — Ростов-на-Дону, ул. 339-й Стрелковой Дивизии, 10А/18"
+                            src="https://yandex.ru/map-widget/v1/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D1%83%D0%BB.%20339-%D0%B9%20%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%94%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D0%B8%2C%2010%D0%90%2F18&z=16" 
+                            class="w-full h-full min-h-[340px] border-0 grayscale-[20%] contrast-[95%]"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ПОДВАЛ (FOOTER) ================= -->
+    <footer class="bg-espresso text-cream/80 py-10 border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div class="flex items-center gap-3">
+                <span class="font-serif text-lg text-white font-medium">Аида</span>
+                <span class="text-white/30">•</span>
+                <span>Brow &amp; Lash Master • Ростов-на-Дону</span>
+            </div>
+            <p class="text-cream/60 text-center sm:text-right">
+                ул. 339-й Стрелковой Дивизии, 10А/18 • Ежедневно 10:00 – 20:00
+            </p>
+        </div>
+    </footer>
+
+    <!-- ================= НИЖНЯЯ МОБИЛЬНАЯ ПАНЕЛЬ БЫСТРОЙ ЗАПИСИ ================= -->
+    <div class="fixed bottom-0 inset-x-0 z-30 md:hidden bg-white/95 backdrop-blur-md border-t border-sandBorder px-4 py-3 shadow-lg">
+        <div class="flex items-center gap-2.5 max-w-md mx-auto">
+            <button onclick="openBookingModal()" 
+                    class="flex-1 py-3 px-4 rounded-full bg-terracotta text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-sm active:scale-[0.98]">
+                <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                <span>Записаться онлайн</span>
+            </button>
+            <a href="https://wa.me/79000000000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%B8%D0%B4%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%83." 
+               target="_blank" 
+               rel="noopener noreferrer"
+               aria-label="WhatsApp"
+               class="w-12 h-11 rounded-full bg-cream border border-sandBorder flex items-center justify-center text-emerald-600 shrink-0 active:scale-[0.95]">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- ================= МОДАЛЬНОЕ ОКНО ОНЛАЙН-ЗАПИСИ ================= -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-espresso/60 backdrop-blur-sm overflow-y-auto">
+        <div class="relative w-full max-w-2xl bg-cream rounded-[32px] border border-sandBorder shadow-modal overflow-hidden animate-modal my-auto">
+            
+            <!-- Шапка модального окна -->
+            <div class="bg-white px-6 sm:px-8 py-5 border-b border-sandBorder flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.2em] text-terracotta font-semibold">Онлайн-запись</span>
+                    <h3 class="font-serif text-xl sm:text-2xl font-medium text-espresso" id="modal-step-title">Шаг 1 из 3 — Выбор услуг</h3>
+                </div>
+                <button onclick="closeBookingModal()" 
+                        aria-label="Закрыть окно"
+                        class="w-10 h-10 rounded-full bg-cream border border-sandBorder flex items-center justify-center text-espressoMuted hover:text-espresso transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Индикатор прогресса -->
+            <div id="modal-progress-bar" class="grid grid-cols-3 h-1 bg-sandBorder">
+                <div id="prog-1" class="bg-terracotta transition-all duration-300"></div>
+                <div id="prog-2" class="bg-transparent transition-all duration-300"></div>
+                <div id="prog-3" class="bg-transparent transition-all duration-300"></div>
+            </div>
+
+            <!-- Тело модального окна -->
+            <div class="p-6 sm:p-8 max-h-[75vh] overflow-y-auto">
+                
+                <!-- Сообщение об ошибке валидации (вместо alert) -->
+                <div id="modal-error" class="hidden mb-5 p-3.5 rounded-2xl bg-red-50 border border-red-200 text-red-800 text-xs sm:text-sm flex items-center gap-2.5">
+                    <i data-lucide="alert-circle" class="w-4 h-4 shrink-0 text-red-600"></i>
+                    <span id="modal-error-text">Пожалуйста, выберите хотя бы одну услугу.</span>
+                </div>
+
+                <!-- ШАГ 1: ВЫБОР УСЛУГ -->
+                <div id="step-1" class="space-y-3">
+                    <p class="text-sm text-espressoMuted mb-4">Вы можете выбрать одну или несколько процедур для одного визита:</p>
+                    <div id="modal-services-list" class="space-y-2.5">
+                        <!-- Список услуг рендерится JS -->
+                    </div>
+                </div>
+
+                <!-- ШАГ 2: ВЫБОР ДАТЫ И ВРЕМЕНИ -->
+                <div id="step-2" class="hidden space-y-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-espresso mb-3">Выберите удобную дату (ближайшие 7 дней)</label>
+                        <div id="modal-dates-list" class="grid grid-cols-3 sm:grid-cols-4 gap-2.5">
+                            <!-- Даты рендерятся JS -->
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-espresso mb-3">Свободное время</label>
+                        <div id="modal-times-list" class="grid grid-cols-3 sm:grid-cols-5 gap-2.5">
+                            <!-- Слоты времени рендерятся JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ШАГ 3: КОНТАКТНЫЕ ДАННЫЕ -->
+                <div id="step-3" class="hidden space-y-5">
+                    <!-- Сводка выбранного -->
+                    <div class="bg-white rounded-2xl p-4 border border-sandBorder space-y-2 text-sm">
+                        <div class="flex items-center justify-between text-espressoMuted">
+                            <span>Дата и время:</span>
+                            <span id="summary-datetime" class="font-semibold text-espresso">—</span>
+                        </div>
+                        <div class="flex items-start justify-between gap-4 text-espressoMuted">
+                            <span>Услуги:</span>
+                            <span id="summary-services" class="font-medium text-espresso text-right">—</span>
+                        </div>
+                        <div class="pt-2 border-t border-sandBorder flex items-center justify-between">
+                            <span class="font-semibold text-espresso">Итого:</span>
+                            <span id="summary-total" class="font-serif text-xl font-semibold text-terracotta">0 ₽</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-espressoMuted mb-1.5">Ваше имя *</label>
+                            <input type="text" id="client-name" placeholder="Например, Анна" 
+                                   class="w-full px-4 py-3.5 rounded-2xl bg-white border border-sandBorder text-espresso text-sm focus:outline-none focus:border-terracotta transition-colors">
+                        </div>
+                        <div>
+                            <label for="client-phone" class="block text-xs font-semibold uppercase tracking-wider text-espressoMuted mb-1.5">Телефон (WhatsApp / Telegram) *</label>
+                            <input type="tel" id="client-phone" placeholder="+7 (999) 000-00-00" 
+                                   class="w-full px-4 py-3.5 rounded-2xl bg-white border border-sandBorder text-espresso text-sm focus:outline-none focus:border-terracotta transition-colors">
+                        </div>
+                        <div>
+                            <label for="client-comment" class="block text-xs font-semibold uppercase tracking-wider text-espressoMuted mb-1.5">Пожелания к процедуре (необязательно)</label>
+                            <textarea id="client-comment" rows="2" placeholder="Например: предпочитаю максимально естественный завиток или тёплый оттенок бровей" 
+                                      class="w-full px-4 py-3 rounded-2xl bg-white border border-sandBorder text-espresso text-sm focus:outline-none focus:border-terracotta transition-colors resize-none"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ШАГ 4: ЭКРАН УСПЕШНОГО ПОДТВЕРЖДЕНИЯ -->
+                <div id="step-success" class="hidden text-center py-4 space-y-6">
+                    <div class="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-600 flex items-center justify-center mx-auto">
+                        <i data-lucide="check" class="w-8 h-8"></i>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="font-serif text-3xl font-medium text-espresso">Вы записаны!</h4>
+                        <p class="text-sm text-espressoMuted max-w-md mx-auto">
+                            Ваша заявка успешно сформирована. Жду вас в студии по адресу: <strong class="text-espresso">г. Ростов-на-Дону, ул. 339-й Стрелковой Дивизии, 10А/18</strong>.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-5 border border-sandBorder text-left max-w-md mx-auto space-y-2.5 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-espressoMuted">Клиент:</span>
+                            <span id="final-name" class="font-semibold text-espresso">—</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-espressoMuted">Дата и время:</span>
+                            <span id="final-datetime" class="font-semibold text-espresso">—</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                            <span class="text-espressoMuted">Услуги:</span>
+                            <span id="final-services" class="font-medium text-espresso text-right">—</span>
+                        </div>
+                        <div class="pt-2.5 border-t border-sandBorder flex justify-between items-center">
+                            <span class="font-semibold text-espresso">Стоимость:</span>
+                            <span id="final-total" class="font-serif text-xl font-semibold text-terracotta">—</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                        <a id="final-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-700 transition-colors shadow-sm">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Продублировать бронь в WhatsApp</span>
+                        </a>
+                        <button onclick="closeBookingModal()" 
+                                class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white border border-sandBorder text-espresso text-sm font-medium hover:border-terracotta transition-colors">
+                            Вернуться на сайт
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Нижняя панель навигации модалки (скрывается на экране успеха) -->
+            <div id="modal-footer" class="bg-white px-6 sm:px-8 py-4 border-t border-sandBorder flex items-center justify-between gap-4">
+                <div>
+                    <p class="text-xs text-espressoMuted">Выбрано: <span id="footer-count" class="font-semibold text-espresso">0 услуг</span></p>
+                    <p class="font-serif text-lg font-semibold text-espresso" id="footer-total">0 ₽</p>
+                </div>
+
+                <div class="flex items-center gap-2.5">
+                    <button id="btn-prev-step" onclick="prevStep()" class="hidden px-5 py-3 rounded-full bg-cream border border-sandBorder text-espresso text-sm font-medium hover:border-terracotta transition-colors">
+                        Назад
+                    </button>
+                    <button id="btn-next-step" onclick="nextStep()" class="px-6 py-3 rounded-full bg-terracotta text-white text-sm font-medium hover:bg-terracottaHover transition-all shadow-sm">
+                        Далее
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= JAVASCRIPT ЛОГИКА ================= -->
+    <script>
+        // Инициализация иконок Lucide
+        lucide.createIcons();
+
+        // База услуг мастера Аиды (на основе данных профиля)
+        const SERVICES = [
+            {
+                id: 'lash-lam-botox',
+                category: 'lashes',
+                categoryLabel: 'Ресницы',
+                title: 'Ламинирование ресниц + окрашивание + ботокс',
+                description: 'Глубокое питание составами InLei / Lash Botox, стойкое окрашивание и идеальный завиток без утяжеления.',
+                duration: 60,
+                price: 2200,
+                popular: true
+            },
+            {
+                id: 'lash-lam-classic',
+                category: 'lashes',
+                categoryLabel: 'Ресницы',
+                title: 'Ламинирование ресниц (классика без окрашивания)',
+                description: 'Естественный лифтинг и прикорневой изгиб натуральных ресниц с сохранением природного оттенка.',
+                duration: 50,
+                price: 1800,
+                popular: false
+            },
+            {
+                id: 'brow-arch',
+                category: 'brows',
+                categoryLabel: 'Брови',
+                title: 'Архитектура бровей (коррекция + окрашивание)',
+                description: 'Построение гармоничной формы по анатомии лица, деликатная коррекция воском/пинцетом и окрашивание краской или хной.',
+                duration: 45,
+                price: 1500,
+                popular: false
+            },
+            {
+                id: 'brow-long-lam',
+                category: 'brows',
+                categoryLabel: 'Брови',
+                title: 'Долговременная укладка бровей + коррекция + окрашивание + уход',
+                description: 'Бережная фиксация непослушных волосков в нужном направлении, окрашивание и восстанавливающий уход.',
+                duration: 60,
+                price: 2300,
+                popular: false
+            },
+            {
+                id: 'combo-ideal-look',
+                category: 'combo',
+                categoryLabel: 'Комплекс',
+                title: 'Комбо «Идеальный взгляд»: Ламинирование ресниц + оформление бровей',
+                description: 'Полное преображение взгляда за один визит: ламинирование ресниц с окрашиванием и архитектура бровей.',
+                duration: 90,
+                price: 3300,
+                popular: true
+            },
+            {
+                id: 'brow-happiness',
+                category: 'brows',
+                categoryLabel: 'Уход',
+                title: 'Счастье для бровей / восстановительный ботокс-уход',
+                description: 'Интенсивная реконструкция, увлажнение и стимуляция роста ослабленных или пересушенных волосков.',
+                duration: 30,
+                price: 900,
+                popular: false
+            }
+        ];
+
+        const TIME_SLOTS = ['10:00', '12:00', '14:30', '16:30', '18:30'];
+        const WHATSAPP_PHONE = '79000000000'; // Контактный номер для формирования ссылки WhatsApp
+
+        // Состояние модального окна записи
+        let bookingState = {
+            step: 1,
+            selectedServiceIds: [],
+            selectedDateIndex: 0,
+            selectedTime: '12:00',
+            dates: []
+        };
+
+        // Генерация ближайших 7 дней на русском языке
+        function generateNext7Days() {
+            const daysOfWeek = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
+            const months = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+            const result = [];
+            const today = new Date();
+
+            for (let i = 0; i < 7; i++) {
+                const d = new Date(today);
+                d.setDate(today.getDate() + i);
+                const dayLabel = i === 0 ? 'Сегодня' : (i === 1 ? 'Завтра' : daysOfWeek[d.getDay()]);
+                const dateStr = `${d.getDate()} ${months[d.getMonth()]}`;
+                result.push({
+                    index: i,
+                    dayLabel,
+                    dateStr,
+                    fullLabel: `${dateStr} (${dayLabel})`
+                });
+            }
+            return result;
+        }
+
+        bookingState.dates = generateNext7Days();
+
+        // Форматирование цены
+        function formatPrice(num) {
+            return num.toLocaleString('ru-RU') + ' ₽';
+        }
+
+        // Рендер карточек услуг на основной странице
+        function renderServicesGrid(filter = 'all') {
+            const grid = document.getElementById('services-grid');
+            const filtered = filter === 'all' 
+                ? SERVICES 
+                : SERVICES.filter(s => s.category === filter);
+
+            grid.innerHTML = filtered.map(service => `
+                <div class="bg-cream/50 hover:bg-white rounded-3xl p-7 border border-sandBorder shadow-card hover:shadow-soft transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-medium bg-white border border-sandBorder text-espressoMuted">
+                                ${service.categoryLabel}
+                            </span>
+                            <div class="flex items-center gap-2">
+                                ${service.popular ? `<span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-terracottaLight text-terracotta">Хит записи</span>` : ''}
+                                <span class="text-xs text-espressoMuted flex items-center gap-1">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5 text-terracotta"></i>
+                                    ${service.duration} мин
+                                </span>
+                            </div>
+                        </div>
+
+                        <h3 class="font-serif text-xl font-medium text-espresso leading-snug group-hover:text-terracotta transition-colors">
+                            ${service.title}
+                        </h3>
+                        <p class="text-sm text-espressoMuted mt-3 leading-relaxed">
+                            ${service.description}
+                        </p>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t border-sandBorder flex items-center justify-between gap-4">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-espressoMuted block">Стоимость</span>
+                            <span class="font-serif text-2xl font-semibold text-espresso">${formatPrice(service.price)}</span>
+                        </div>
+                        <button onclick="openBookingModal('${service.id}')" 
+                                class="px-5 py-2.5 rounded-full bg-espresso text-cream text-sm font-medium hover:bg-terracotta transition-colors active:scale-[0.97]">
+                            Записаться
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+
+            lucide.createIcons();
+        }
+
+        // Обработка кликов по фильтрам категорий
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-espresso', 'text-cream');
+                    b.classList.add('bg-cream', 'text-espressoMuted', 'border', 'border-sandBorder');
+                });
+                btn.classList.remove('bg-cream', 'text-espressoMuted', 'border', 'border-sandBorder');
+                btn.classList.add('bg-espresso', 'text-cream');
+                renderServicesGrid(btn.dataset.filter);
+            });
+        });
+
+        // ================= УПРАВЛЕНИЕ МОДАЛЬНЫМ ОКНОМ ЗАПИСИ =================
+
+        function openBookingModal(preselectedServiceId = null) {
+            bookingState.step = 1;
+            if (preselectedServiceId) {
+                bookingState.selectedServiceIds = [preselectedServiceId];
+            } else if (bookingState.selectedServiceIds.length === 0) {
+                bookingState.selectedServiceIds = [];
+            }
+            hideModalError();
+            renderModalServices();
+            renderModalDatesAndTimes();
+            updateModalStepUI();
+
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function showModalError(msg) {
+            const errBox = document.getElementById('modal-error');
+            document.getElementById('modal-error-text').textContent = msg;
+            errBox.classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function hideModalError() {
+            document.getElementById('modal-error').classList.add('hidden');
+        }
+
+        function toggleServiceSelection(serviceId) {
+            hideModalError();
+            const idx = bookingState.selectedServiceIds.indexOf(serviceId);
+            if (idx > -1) {
+                bookingState.selectedServiceIds.splice(idx, 1);
+            } else {
+                bookingState.selectedServiceIds.push(serviceId);
+            }
+            renderModalServices();
+            updateFooterSummary();
+        }
+
+        function renderModalServices() {
+            const container = document.getElementById('modal-services-list');
+            container.innerHTML = SERVICES.map(service => {
+                const isSelected = bookingState.selectedServiceIds.includes(service.id);
+                return `
+                    <div onclick="toggleServiceSelection('${service.id}')" 
+                         class="cursor-pointer rounded-2xl p-4 border transition-all flex items-center justify-between gap-4 ${isSelected ? 'bg-terracottaLight/60 border-terracotta shadow-sm' : 'bg-white border-sandBorder hover:border-terracotta/50'}">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-5 h-5 rounded-md border mt-0.5 flex items-center justify-center shrink-0 transition-colors ${isSelected ? 'bg-terracotta border-terracotta text-white' : 'border-espressoMuted/40 bg-white'}">
+                                ${isSelected ? '<i data-lucide="check" class="w-3.5 h-3.5"></i>' : ''}
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-espresso leading-snug">${service.title}</p>
+                                <p class="text-xs text-espressoMuted mt-1">${service.duration} мин</p>
+                            </div>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-lg font-semibold text-espresso">${formatPrice(service.price)}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            updateFooterSummary();
+            lucide.createIcons();
+        }
+
+        function selectDate(index) {
+            bookingState.selectedDateIndex = index;
+            renderModalDatesAndTimes();
+        }
+
+        function selectTime(time) {
+            bookingState.selectedTime = time;
+            renderModalDatesAndTimes();
+        }
+
+        function renderModalDatesAndTimes() {
+            const datesContainer = document.getElementById('modal-dates-list');
+            datesContainer.innerHTML = bookingState.dates.map(d => {
+                const active = d.index === bookingState.selectedDateIndex;
+                return `
+                    <button type="button" onclick="selectDate(${d.index})" 
+                            class="p-3 rounded-2xl border text-center transition-all ${active ? 'bg-espresso text-cream border-espresso shadow-sm' : 'bg-white text-espresso border-sandBorder hover:border-terracotta'}">
+                        <span class="block text-[11px] uppercase tracking-wider ${active ? 'text-cream/70' : 'text-espressoMuted'}">${d.dayLabel}</span>
+                        <span class="block text-sm font-semibold mt-0.5">${d.dateStr}</span>
+                    </button>
+                `;
+            }).join('');
+
+            const timesContainer = document.getElementById('modal-times-list');
+            timesContainer.innerHTML = TIME_SLOTS.map(t => {
+                const active = t === bookingState.selectedTime;
+                return `
+                    <button type="button" onclick="selectTime('${t}')" 
+                            class="py-3 px-2 rounded-2xl border text-sm font-semibold transition-all ${active ? 'bg-terracotta text-white border-terracotta shadow-sm' : 'bg-white text-espresso border-sandBorder hover:border-terracotta'}">
+                        ${t}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function getSelectedServicesObjects() {
+            return SERVICES.filter(s => bookingState.selectedServiceIds.includes(s.id));
+        }
+
+        function updateFooterSummary() {
+            const selected = getSelectedServicesObjects();
+            const total = selected.reduce((sum, s) => sum + s.price, 0);
+            const count = selected.length;
+            const word = count === 1 ? 'услуга' : (count >= 2 && count <= 4 ? 'услуги' : 'услуг');
+
+            document.getElementById('footer-count').textContent = `${count} ${word}`;
+            document.getElementById('footer-total').textContent = formatPrice(total);
+        }
+
+        function updateModalStepUI() {
+            const step = bookingState.step;
+            const step1El = document.getElementById('step-1');
+            const step2El = document.getElementById('step-2');
+            const step3El = document.getElementById('step-3');
+            const successEl = document.getElementById('step-success');
+            const footerEl = document.getElementById('modal-footer');
+            const btnPrev = document.getElementById('btn-prev-step');
+            const btnNext = document.getElementById('btn-next-step');
+            const titleEl = document.getElementById('modal-step-title');
+
+            step1El.classList.add('hidden');
+            step2El.classList.add('hidden');
+            step3El.classList.add('hidden');
+            successEl.classList.add('hidden');
+            footerEl.classList.remove('hidden');
+
+            document.getElementById('prog-1').className = step >= 1 ? 'bg-terracotta transition-all duration-300' : 'bg-transparent';
+            document.getElementById('prog-2').className = step >= 2 ? 'bg-terracotta transition-all duration-300' : 'bg-transparent';
+            document.getElementById('prog-3').className = step >= 3 ? 'bg-terracotta transition-all duration-300' : 'bg-transparent';
+
+            if (step === 1) {
+                titleEl.textContent = 'Шаг 1 из 3 — Выбор услуг';
+                step1El.classList.remove('hidden');
+                btnPrev.classList.add('hidden');
+                btnNext.textContent = 'Выбрать дату и время';
+            } else if (step === 2) {
+                titleEl.textContent = 'Шаг 2 из 3 — Дата и время';
+                step2El.classList.remove('hidden');
+                btnPrev.classList.remove('hidden');
+                btnNext.textContent = 'Указать контакты';
+            } else if (step === 3) {
+                titleEl.textContent = 'Шаг 3 из 3 — Ваши контакты';
+                step3El.classList.remove('hidden');
+                btnPrev.classList.remove('hidden');
+                btnNext.textContent = 'Подтвердить запись';
+
+                // Заполняем сводку
+                const selected = getSelectedServicesObjects();
+                const dateObj = bookingState.dates[bookingState.selectedDateIndex];
+                const total = selected.reduce((sum, s) => sum + s.price, 0);
+
+                document.getElementById('summary-datetime').textContent = `${dateObj.fullLabel}, ${bookingState.selectedTime}`;
+                document.getElementById('summary-services').textContent = selected.map(s => s.title).join('; ');
+                document.getElementById('summary-total').textContent = formatPrice(total);
+            } else if (step === 4) {
+                titleEl.textContent = 'Запись подтверждена';
+                successEl.classList.remove('hidden');
+                footerEl.classList.add('hidden');
+            }
+        }
+
+        function prevStep() {
+            hideModalError();
+            if (bookingState.step > 1) {
+                bookingState.step -= 1;
+                updateModalStepUI();
+            }
+        }
+
+        function nextStep() {
+            hideModalError();
+            if (bookingState.step === 1) {
+                if (bookingState.selectedServiceIds.length === 0) {
+                    showModalError('Пожалуйста, выберите хотя бы одну услугу, чтобы продолжить.');
+                    return;
+                }
+                bookingState.step = 2;
+                updateModalStepUI();
+            } else if (bookingState.step === 2) {
+                if (!bookingState.selectedTime) {
+                    showModalError('Пожалуйста, выберите удобное время для записи.');
+                    return;
+                }
+                bookingState.step = 3;
+                updateModalStepUI();
+            } else if (bookingState.step === 3) {
+                const name = document.getElementById('client-name').value.trim();
+                const phone = document.getElementById('client-phone').value.trim();
+                const comment = document.getElementById('client-comment').value.trim();
+
+                if (!name) {
+                    showModalError('Пожалуйста, укажите ваше имя.');
+                    return;
+                }
+                if (phone.length < 6) {
+                    showModalError('Пожалуйста, введите корректный номер телефона для связи.');
+                    return;
+                }
+
+                // Формирование финального экрана
+                const selected = getSelectedServicesObjects();
+                const dateObj = bookingState.dates[bookingState.selectedDateIndex];
+                const total = selected.reduce((sum, s) => sum + s.price, 0);
+                const servicesText = selected.map(s => s.title).join(', ');
+                const dateTimeText = `${dateObj.fullLabel} в ${bookingState.selectedTime}`;
+
+                document.getElementById('final-name').textContent = `${name} (${phone})`;
+                document.getElementById('final-datetime').textContent = dateTimeText;
+                document.getElementById('final-services').textContent = servicesText;
+                document.getElementById('final-total').textContent = formatPrice(total);
+
+                // Формируем готовое сообщение для WhatsApp
+                let waMessage = `Здравствуйте, Аида! Я оформила онлайн-запись на сайте:\n` +
+                    `• Имя: ${name}\n` +
+                    `• Телефон: ${phone}\n` +
+                    `• Дата и время: ${dateTimeText}\n` +
+                    `• Услуги: ${servicesText}\n` +
+                    `• Стоимость: ${formatPrice(total)}`;
+                if (comment) {
+                    waMessage += `\n• Комментарий: ${comment}`;
+                }
+
+                document.getElementById('final-whatsapp-link').href = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(waMessage)}`;
+
+                bookingState.step = 4;
+                updateModalStepUI();
+                lucide.createIcons();
+            }
+        }
+
+        // Закрытие модального окна по клику на фон или Escape
+        document.getElementById('booking-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'booking-modal') {
+                closeBookingModal();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeBookingModal();
+            }
+        });
+
+        // Первичная отрисовка услуг при загрузке страницы
+        renderServicesGrid('all');
+    </script>
+</body>
+</html>
